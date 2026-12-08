@@ -1,5 +1,12 @@
 # Change Log
 
+## 1.1.22
+
+### Patch Changes
+
+- 732da93: Update the columns used on the GitHub project board with the actual names, so that progress is properly calculated
+- c5cd5bb: Update component progress
+
 ## 1.1.21
 
 ### Patch Changes
