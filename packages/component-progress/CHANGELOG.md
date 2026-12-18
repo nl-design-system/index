@@ -1,5 +1,11 @@
 # Change Log
 
+## 1.1.25
+
+### Patch Changes
+
+- 61aac14: Update component progress
+
 ## 1.1.24
 
 ### Patch Changes
