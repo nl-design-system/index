@@ -1,5 +1,11 @@
 # Change Log
 
+## 1.1.26
+
+### Patch Changes
+
+- 510355b: Update component progress
+
 ## 1.1.25
 
 ### Patch Changes
