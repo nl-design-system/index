@@ -1,5 +1,11 @@
 # Change Log
 
+## 1.1.27
+
+### Patch Changes
+
+- 15246f1: Update component progress
+
 ## 1.1.26
 
 ### Patch Changes
